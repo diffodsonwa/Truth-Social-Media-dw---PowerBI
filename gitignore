@@ -1,0 +1,39 @@
+# Raw input datasets (excluded from version control)
+data/
+truth.csv
+users.xml
+follows.json
+external_urls.json
+hashtags.json
+media.json
+quotes.json
+subsample_events.xml
+*.arff
+
+# Cleaned DW CSVs (hosted via GitHub Releases instead of the repo tree)
+Assignment_4_Data_Preparation/Clean_Datasets/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visual Studio / SSIS local user & build caches
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+bin/   
+obj/ 
+
+
