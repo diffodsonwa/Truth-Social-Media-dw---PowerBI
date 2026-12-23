@@ -1,6 +1,6 @@
 # Decision Support Systems (LDS): Truth Social Data Warehouse & BI System
 
-An end-to-end data warehousing, ETL, OLAP modeling, and Business Intelligence pipeline analyzing **Truth Social** posts, user interactions, and event sequences (creation, likes, re-truths, and replies) using **Python** (no Pandas for core ETL), **Microsoft SQL Server (SSMS)**, **SSIS**, **SSAS / MDX**, and **Power BI**.
+An end-to-end data warehousing, ETL, OLAP modeling, and Business Intelligence pipeline analyzing **Truth Social** posts, user interactions, and event sequences (creation, likes, re-truths, and replies) using **Python** (no Pandas for core ETL), **Microsoft SQL Server (SSMS)**, **SSIS**, **SSAS/ MDX** and **Power BI**.
 
 ---
 
@@ -8,9 +8,13 @@ An end-to-end data warehousing, ETL, OLAP modeling, and Business Intelligence pi
 
 lds-truth-social-dw-bi/
 ├── README.md                                  # Project overview, setup and execution guide
+
 ├── requirements.txt                           # Python dependencies (non-Pandas core pipeline)
+
 ├── .gitignore                                 # Excludes raw datasets, large exports & local configs
+
 ├── data/                                      # Local raw datasets (excluded from Git)
+
 ├── python/                                    # Assignments 1–6: Cleaning, profiling, DW schema & loading
 │   ├── 01_data_cleaning_and_profiling.py      # EDA, cleaning, ARFF integration & post categorization
 │   ├── 02_create_dw_schema.sql                # Dual-schema DDL (_python and _IS tables in Group-ID_DB)
