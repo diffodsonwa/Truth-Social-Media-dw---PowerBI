@@ -78,7 +78,4 @@ Follow the project folders sequentially across **Assignments 1–21**:
 **Data Availability:** Download [`Clean_Datasets.zip`](https://github.com/diffodsonwa/Truth-Social-Media-dw---PowerBI/releases/download/v1.0-dataset/Clean_Datasets.zip) from the repository Releases and extract it into `Assignment_4_Data_Preparation/Clean_Datasets/` before running Assignments 5–7.  
 
 ---
-
-## 5. Author
-**Armand Diffodsonwa** : University of Pisa (Decision Support Systems)
 ````
