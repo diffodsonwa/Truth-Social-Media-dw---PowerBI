@@ -7,7 +7,7 @@ An end-to-end data warehousing, ETL, OLAP modeling and Business Intelligence pip
 ## 1. Repository Structure
 
 ```text
-lds-truth-social-dw-bi/
+Truth-Social-Media-dw- PowerBI/     
 ├── README.md                                 # Project overview, setup and execution guide
 ├── requirements.txt                          # Python dependencies (non-Pandas core pipeline)
 ├── .gitignore                                # Excludes raw datasets, large exports & local configs
@@ -26,9 +26,9 @@ lds-truth-social-dw-bi/
 ## 2. Environment Setup
 
 ```bash
-git clone [https://github.com/diffodsonwa/lds-truth-social-dw-bi.git](https://github.com/diffodsonwa/lds-truth-social-dw-bi.git)
-cd lds-truth-social-dw-bi
-pip install -r requirements.txt
+git clone https://github.com/diffodsonwa/Truth-Social-Media-dw---PowerBI.git
+cd Truth-Social-Media-dw---PowerBI
+pip install -r requirements.txt  
 ```
 
 **Prerequisites:**
@@ -45,12 +45,7 @@ Raw datasets are excluded from version control due to size and course delivery r
 
 * **Core Files:** `truth.csv` (posts), `users.xml` (accounts), `follows.json` (social graph), `external_urls.json`, `hashtags.json`, `media.json`, `quotes.json`, and `subsample_events.xml` (event sample).
 * **External Corpus Integration:** `.arff` dataset from the DidaWiki archive (*trump-truth-social-archive*).
-* **Full Events Table:** `ProjectAdditionalData2627.events` on the course SQL Server (used for the ≥5% JSON extract in Python and full fact table processing in SSIS).
-
-**Dual-Schema Architecture (`Group-ID_DB`):**
-* **`*_python`** — tables populated via Python scripts from the prepared CSV files.
-* **`*_IS`** — parallel schema populated via SSIS, using the full `events` dataset for downstream analytical tasks.
-
+* **Full Events Table:** `ProjectAdditionalData2627.events` on the course SQL Server (used for the ≥5% JSON extract in Python and full fact table processing in SSIS).  
 ---
 
 ## 4. Execution Workflow
@@ -79,8 +74,11 @@ Follow the project folders sequentially across **Assignments 1–21**:
    * **Assignment 20:** Interactive visualization highlighting reactions to a specific relevant event.
    * **Assignment 21:** Interactive dashboard analyzing Donald Trump's activity across relevant time periods.
 
+
+**Data Availability:** Download [`Clean_Datasets.zip`](https://github.com/diffodsonwa/Truth-Social-Media-dw---PowerBI/releases/download/v1.0-dataset/Clean_Datasets.zip) from the repository Releases and extract it into `Assignment_4_Data_Preparation/Clean_Datasets/` before running Assignments 5–7.  
+
 ---
 
 ## 5. Author
-**Armand Diffodsonwa** : University of Pisa (Decision Support Systems — LDS Project, 2026–2027)
+**Armand Diffodsonwa** : University of Pisa (Decision Support Systems)
 ````
